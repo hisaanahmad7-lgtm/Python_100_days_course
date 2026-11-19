@@ -29,3 +29,9 @@ print("Hi".center(10, "-"))  # Output: ----Hi----
 print("hello".index("l"))  # Output: 2
 print("hello hello".count("ll"))  # Output: 2
 print("A".__add__("B"))  # Output: AB
+
+txt = "Hisaan Ahamd"
+mynew_txt =  txt.replace("a" , "CCC")
+print(mynew_txt)
+alpha = mynew_txt.swapcase()
+print(alpha)
